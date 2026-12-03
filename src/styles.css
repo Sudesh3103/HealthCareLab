@@ -13,6 +13,11 @@ a{color:inherit;text-decoration:none}ul{list-style:none}
 .logo small{font-size:10.5px;color:var(--blue);font-weight:500}.logo.light,.logo.light small{color:#fff}
 .nav{display:flex;gap:40px}.nav a{font-size:14.5px;padding:10px 2px;border-bottom:3px solid transparent;font-weight:500}
 .nav a.active{color:var(--blue);border-color:var(--blue)}
+.menu-toggle{display:none;align-items:center;justify-content:center;width:42px;height:42px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--blue);cursor:pointer}
+.whatsapp-float{position:fixed;right:24px;bottom:24px;z-index:30;display:flex;align-items:center;justify-content:center;width:58px;height:58px;padding:0;border-radius:50%;background:#25d366;color:#fff;box-shadow:0 4px 14px rgba(0,0,0,.2);transition:background .2s,transform .2s}
+.whatsapp-float:hover{background:#1ebe5d;transform:translateY(-2px)}
+.whatsapp-icon{position:relative;display:flex;align-items:center;justify-content:center}
+.whatsapp-icon svg:last-child{position:absolute;top:7px;left:7px}
 /* buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:8px;font:500 14px 'Poppins';cursor:pointer;border:1.5px solid var(--blue);transition:.2s}
 .btn-primary{background:var(--blue);color:#fff}.btn-primary:hover{background:var(--navy)}
@@ -93,7 +98,10 @@ h3{font-size:16px;font-weight:600;color:var(--navy)}
 /* form */
 .form{display:grid;gap:12px;margin-top:20px}.form input,.form select,.form textarea{padding:12px;border:1px solid var(--line);border-radius:8px;font:14px 'Poppins'}
 /* responsive */
-@media(max-width:1000px){.grid-5{grid-template-columns:repeat(2,1fr)}.grid-4{grid-template-columns:repeat(2,1fr)}.about-grid,.svc-layout,.split,.bottom-grid,.hero-grid{grid-template-columns:1fr}.why-band,.strip,.strip.five{grid-template-columns:1fr 1fr}.nav{display:none}.hero-img{min-height:200px}.mvv{border:0;padding:0}.topbar .row>div{display:none}.cta{flex-direction:column;text-align:center}}
+@media(max-width:1000px){.grid-5{grid-template-columns:repeat(2,1fr)}.grid-4{grid-template-columns:repeat(2,1fr)}.about-grid,.svc-layout,.split,.bottom-grid,.hero-grid{grid-template-columns:1fr}.why-band,.strip,.strip.five{grid-template-columns:1fr 1fr}.header .container{position:relative}.nav{display:none;position:absolute;top:100%;left:0;right:0;z-index:1;flex-direction:column;gap:0;padding:8px 16px;background:#fff;box-shadow:0 8px 18px rgba(18,48,90,.14)}.nav.nav-open{display:flex}.nav a{padding:12px 4px;border-bottom:1px solid var(--line)}.menu-toggle{display:inline-flex}.hero-img{min-height:200px}.mvv{border:0;padding:0}.topbar .row>div{display:none}.cta{flex-direction:column;text-align:center}}
+@media(max-width:560px){.header .btn-primary{display:none}.nav{left:-4.35%;right:-4.35%;padding:8px 4.35%}}
+@media(max-width:560px){.whatsapp-float{right:16px;bottom:16px}}
+@media(max-width:560px){.foot-nav{width:100%;flex-wrap:wrap;gap:12px 20px}}
 @media(max-width:560px){.grid-5,.grid-4,.why-grid,.feature-card,.offer{grid-template-columns:1fr}.mini-feats{flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
